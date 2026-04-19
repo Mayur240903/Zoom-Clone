@@ -1,4 +1,4 @@
-# Zoom Clone
+# LinkRoom — Instant video collaboration tool
 
 A full-stack video conferencing web application that enables real-time video calls, chat functionality, and meeting management. Built with modern web technologies to provide a seamless communication experience.
 
